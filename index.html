@@ -7,7 +7,7 @@
 <meta name="description" content="FLIXOLIBRARY — an independent film and visual storytelling collective. Explore FLIXOLIBRARY films, completed works and visual stories.">
 <title>FLIXOLIBRARY — Films & Works</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Mono:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@300;400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap');
 :root{--red:#941b19;--deep:#130606;--panel:#200909;--paper:#eee5dc;--muted:#ad9b92;--line:rgba(238,225,216,.2)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--deep);color:var(--paper);font-family:'DM Mono',monospace;overflow-x:hidden}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");mix-blend-mode:screen}
@@ -57,8 +57,173 @@ footer{padding:25px 5.5vw;display:flex;justify-content:space-between;gap:20px;fo
 .fitrat-editorial-poster{display:block;width:100%;height:auto;object-fit:contain;margin-top:24px;border:1px solid #ffffff24;box-shadow:0 20px 65px #0008}
 .fitrat-details .detail-copy{padding-top:0}
 @media(max-width:760px){.fitrat-details{grid-template-columns:minmax(0,1fr);gap:35px}.fitrat-poster-column{max-width:260px}.fitrat-editorial-poster{margin-top:18px}}
-</style>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23941b19'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='white' font-family='Arial'%3EF%3C/text%3E%3C/svg%3E"></head>
+
+/* PREMIUM EDITORIAL TYPOGRAPHY */
+:root{
+  --display:'Cormorant Garamond',Georgia,serif;
+  --sans:'Manrope',Arial,sans-serif;
+  --mono:'DM Mono',monospace;
+  --paper:#f2eae2;
+  --muted:#b7a59b;
+  --line:rgba(242,234,226,.16);
+}
+body{font-family:var(--sans);font-weight:400;letter-spacing:.005em}
+.topbar{padding:25px 6vw;border-bottom:1px solid rgba(242,234,226,.08)}
+.brand{font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.38em}
+.topbar nav{font-family:var(--mono);font-size:9px;letter-spacing:.18em;gap:clamp(14px,2.5vw,34px)}
+.topbar nav a{transition:color .25s ease,opacity .25s ease}
+.topbar nav a:hover{color:#e7aaa0}
+.hero-content{max-width:1200px;padding-left:8vw;padding-bottom:11vh}
+.eyebrow,.kicker{font-family:var(--mono);font-size:9px;letter-spacing:.34em;color:#d08d82}
+.hero h1{
+  font-family:var(--display);font-weight:500;
+  font-size:clamp(82px,15vw,210px);line-height:.72;
+  letter-spacing:-.065em;text-transform:uppercase;
+  margin:34px 0 27px;color:#f2eae2;
+}
+.hero-sub{font-family:var(--mono);font-size:9px;letter-spacing:.25em;line-height:1.9}
+.hero-links a,.outline-link{font-family:var(--mono);font-size:9px;letter-spacing:.2em;padding-bottom:11px}
+.section{padding:clamp(82px,10vw,145px) 9vw}
+.section-head{margin-bottom:clamp(38px,5vw,68px)}
+.section h2,.archive-note h2{
+  font-family:var(--display);font-weight:500;font-size:clamp(58px,8.4vw,112px);
+  line-height:.82;letter-spacing:-.045em;text-transform:uppercase;
+}
+.statement-copy p,.detail-copy p,.archive-note p{
+  font-family:var(--sans);font-weight:300;font-size:clamp(13px,1.15vw,15px);
+  line-height:2.05;letter-spacing:.015em;color:#d4c7bf;
+}
+.statement-copy .motto{
+  font-family:var(--display);font-weight:500;font-size:clamp(39px,5vw,68px);
+  line-height:.92;letter-spacing:-.035em;text-transform:none;
+}
+.work-index,.work-type,.work-meta,.status,.player-caption,footer{
+  font-family:var(--mono);letter-spacing:.16em;
+}
+.work-title{
+  font-family:var(--display);font-weight:500;
+  font-size:clamp(66px,8.8vw,118px);line-height:.78;
+  letter-spacing:-.055em;text-transform:uppercase;margin:24px 0 20px;
+}
+.work-desc{font-family:var(--sans);font-size:13px;font-weight:300;line-height:2;letter-spacing:.01em}
+.work-card{padding:clamp(30px,4vw,54px) 0;gap:clamp(34px,7vw,100px)}
+.work-image{border-color:rgba(242,234,226,.12)}
+.image-placeholder{font-family:var(--display);font-weight:500;letter-spacing:-.04em}
+.credit strong,.regret-credit strong,.cast-card strong{
+  font-family:var(--display);font-weight:500;text-transform:none;letter-spacing:-.025em;
+}
+.credit strong,.regret-credit strong{font-size:clamp(23px,2.8vw,35px)}
+.cast-card strong{font-size:clamp(23px,2.5vw,34px);line-height:1}
+.credit small,.regret-credit small,.cast-card small{
+  font-family:var(--mono);font-size:8px;letter-spacing:.22em
+}
+.cast-card{padding:25px 20px;min-height:145px}
+.confirmed-mark{
+  font-family:var(--display)!important;font-weight:500!important;
+  letter-spacing:-.055em!important;line-height:.82!important;
+}
+.confirmed-copy p{font-family:var(--sans);font-weight:300;line-height:2}
+.archive-note{padding:clamp(90px,12vw,160px) 9vw}
+.archive-note h2{font-size:clamp(64px,10vw,138px);letter-spacing:-.055em}
+.archive-note p{max-width:610px}
+footer{font-size:8px;line-height:1.9}
+::selection{background:#9b2925;color:#fff}
+@media(max-width:760px){
+  .topbar{padding:18px 6vw}
+  .brand{font-size:9px;letter-spacing:.28em}
+  .topbar nav{gap:11px;font-size:7px;letter-spacing:.1em}
+  .hero h1{font-size:clamp(82px,20vw,145px);line-height:.76}
+  .hero-content{padding:0 7vw 12vh}
+  .section h2{font-size:clamp(58px,14vw,88px)}
+  .work-title{font-size:clamp(68px,18vw,100px)}
+  .cast-card{min-height:118px;padding:18px 13px}
+  .cast-card strong{font-size:clamp(21px,6vw,29px)}
+}
+
+
+/* Refined FLIXOLIBRARY wordmark sizing */
+.brand{
+  font-size:clamp(9px,.78vw,11px)!important;
+  letter-spacing:clamp(.16em,.28vw,.25em)!important;
+  white-space:nowrap;
+  line-height:1.2;
+}
+@media(max-width:760px){
+  .topbar{gap:12px;align-items:center}
+  .brand{
+    font-size:clamp(8px,2.15vw,10px)!important;
+    letter-spacing:.14em!important;
+    flex-shrink:1;
+    min-width:0;
+  }
+  .topbar nav{flex-shrink:0;gap:clamp(7px,2vw,12px)}
+}
+@media(max-width:380px){
+  .brand{font-size:8px!important;letter-spacing:.1em!important}
+  .topbar nav{gap:7px;font-size:6.5px}
+}
+
+
+/* Hero wordmark: balanced scale and reliable fit on narrow screens */
+.hero-content{width:100%;max-width:100%;min-width:0}
+.hero h1{
+  display:block;
+  width:100%;
+  max-width:100%;
+  font-size:clamp(42px,8.6vw,116px)!important;
+  line-height:.9!important;
+  letter-spacing:-.045em!important;
+  white-space:nowrap;
+  overflow:visible;
+  margin:26px 0 22px!important;
+}
+@media(max-width:760px){
+  .hero h1{
+    font-size:clamp(30px,9.1vw,48px)!important;
+    letter-spacing:-.035em!important;
+    line-height:1!important;
+    margin:20px 0 18px!important;
+  }
+  .hero-content{padding-left:6vw!important;padding-right:6vw!important}
+}
+@media(max-width:360px){
+  .hero h1{font-size:clamp(27px,8.8vw,32px)!important;letter-spacing:-.04em!important}
+}
+
+
+/* PYADA: stronger editorial title treatment */
+.pyada-editorial-title{
+  display:inline-block;
+  font-family:var(--display,'Cormorant Garamond',Georgia,serif)!important;
+  font-size:1.2em!important;
+  font-weight:600!important;
+  letter-spacing:-.065em!important;
+  line-height:.82!important;
+  color:#f2eae2;
+  text-shadow:0 5px 28px rgba(0,0,0,.38);
+}
+
+
+/* PYADA title — larger, confident editorial treatment */
+#pyada .confirmed-mark{
+  display:inline-block;
+  font-family:var(--display,'Cormorant Garamond',Georgia,serif)!important;
+  font-size:clamp(76px,11vw,148px)!important;
+  font-weight:600!important;
+  line-height:.78!important;
+  letter-spacing:-.065em!important;
+  color:#f2eae2;
+  text-shadow:0 6px 32px rgba(0,0,0,.42);
+  margin:12px 0 8px;
+}
+@media(max-width:760px){
+  #pyada .confirmed-mark{
+    font-size:clamp(66px,17vw,104px)!important;
+    line-height:.82!important;
+  }
+}
+
+</style></head>
 <body>
 <header class="topbar"><a class="brand" href="#top">FLIXOLIBRARY</a><nav><a href="https://flixosol.vercel.app/" target="_blank" rel="noopener noreferrer">Home</a><a href="#about">About</a><a href="#regret">Regret</a><a href="#fitrat">Fitrat</a><a href="#pyada">Pyada</a></nav></header>
 <main>
@@ -118,8 +283,8 @@ Your browser does not support embedded video. Please use a modern browser to wat
 <div class="cast-grid">
 <div class="cast-card reveal"><small>CAST / 01</small><strong>Pranay</strong></div>
 <div class="cast-card reveal"><small>CAST / 02</small><strong>Gourav Paul</strong></div>
-<div class="cast-card reveal"><small>CAST / 03</small><strong>Jhan Sinha</strong></div>
-<div class="cast-card reveal"><small>CAST / 04</small><strong>Anushre</strong></div>
+<div class="cast-card reveal"><small>CAST / 03</small><strong>Jhon Sinha</strong></div>
+<div class="cast-card reveal"><small>CAST / 04</small><strong>Eshika Roy</strong></div>
 <div class="cast-card reveal"><small>CAST / 05</small><strong>Sarnak Deb</strong></div>
 <div class="cast-card reveal"><small>CAST / 06</small><strong>Siddharth Malakar</strong></div>
 <div class="cast-card reveal"><small>CAST / 07</small><strong>Swaraj Bhattacharje</strong></div>
