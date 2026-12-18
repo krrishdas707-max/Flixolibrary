@@ -234,6 +234,10 @@ footer{font-size:8px;line-height:1.9}
 
 /* Functional archive search replaces movie links in the navbar */
 .nav-search{position:relative;display:flex;align-items:center;width:clamp(210px,27vw,330px);height:39px;border:1px solid rgba(238,225,216,.32);background:rgba(10,3,3,.58);backdrop-filter:blur(12px)}
+
+/* Keep the HOME action flush to the right, with search immediately before it. */
+.topbar .nav-search{order:2;margin-left:auto}
+.topbar .topbar-home{order:3;margin-left:14px}
 .nav-search input{width:100%;min-width:0;height:100%;border:0;outline:0;background:transparent;color:var(--paper);padding:0 12px;font:9px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
 .nav-search input::placeholder{color:#b49f96;opacity:.85}
 .nav-search button{width:40px;height:100%;flex:0 0 40px;border:0;border-left:1px solid rgba(238,225,216,.2);background:transparent;color:#e7c9be;display:grid;place-items:center;cursor:pointer}
