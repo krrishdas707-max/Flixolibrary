@@ -248,8 +248,26 @@ footer{font-size:8px;line-height:1.9}
 .search-result:hover,.search-result:focus{background:#45100f;outline:0}
 .search-result small{display:block;color:#bd776e;font-size:8px;letter-spacing:.2em;margin-bottom:5px;text-transform:uppercase}
 .search-empty{padding:15px;color:#bdaaa1;font-size:9px;letter-spacing:.08em;line-height:1.8}
-@media(max-width:760px){.topbar{gap:10px}.topbar-home{height:35px;padding:0 11px;font-size:8px;letter-spacing:.14em}.nav-search{width:clamp(145px,42vw,230px);height:35px}.nav-search input{font-size:8px;padding:0 9px}.nav-search button{width:34px;flex-basis:34px}}
-@media(max-width:390px){.topbar{padding-left:4vw;padding-right:4vw;gap:7px}.topbar .brand{width:94px;flex:0 0 94px}.topbar-home{height:33px;padding:0 8px;font-size:7px;letter-spacing:.1em}.nav-search{width:clamp(120px,37vw,145px);height:33px}.nav-search input{font-size:7px;padding:0 7px}.nav-search button{width:30px;flex-basis:30px}}
+/* Mobile search layout: keep the logo and HOME on the first row, give search
+   its own full-width row, and anchor results to that row (no squeezed controls). */
+@media(max-width:760px){
+  .topbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;padding:14px 6vw 13px;}
+  .topbar .brand{order:1;flex:0 1 auto;width:clamp(118px,34vw,170px);max-width:52%;min-width:0;}
+  .topbar .topbar-home{order:2;margin-left:auto;flex:0 0 auto;height:35px;padding:0 12px;font-size:8px;letter-spacing:.14em;}
+  .topbar .nav-search{order:3;flex:1 0 100%;width:100%;min-width:0;height:39px;margin:0;}
+  .nav-search input{font-size:10px;padding:0 12px;min-width:0;}
+  .nav-search button{width:40px;flex-basis:40px;}
+  .search-results{left:0;right:0;width:100%;max-width:100%;max-height: min(48vh,360px);}
+}
+@media(max-width:390px){
+  .topbar{padding:12px 5vw;gap:9px 10px;}
+  .topbar .brand{width:clamp(108px,35vw,135px);max-width:55%;flex:0 1 auto;}
+  .topbar .brand img{max-height:24px;}
+  .topbar .topbar-home{height:33px;padding:0 10px;font-size:7px;letter-spacing:.1em;}
+  .topbar .nav-search{height:37px;}
+  .nav-search input{font-size:9px;padding:0 10px;}
+  .nav-search button{width:36px;flex-basis:36px;}
+}
 
 </style></head>
 <body>
